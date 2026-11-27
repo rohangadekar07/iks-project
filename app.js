@@ -7,7 +7,7 @@
    ===================================================================== */
 function __threeuiStorageImage(){ return new Image(); }
 const Q=new URLSearchParams(location.search);
-const DIR='assets/';
+const DIR='./';
 const PAGES=[
   {file:"plate-01.svg",title:"The geography of Swarajya",place:"Terrain & movement",photo:{"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rajgad_Fort_in_Pune%2C_Maharashtra.jpg?width=1600", "x": 944.0, "y": 286.0, "w": 720.0, "h": 510.0, "alt": "Modern photograph of Rajgad Fort"}},
   {file:"plate-02.svg",title:"Forts as working institutions",place:"Defence & command",photo:{"url": "https://commons.wikimedia.org/wiki/Special:FilePath/RaigadFort.jpg?width=1600", "x": 944.0, "y": 286.0, "w": 720.0, "h": 510.0, "alt": "Modern photograph of Raigad Fort"}},
