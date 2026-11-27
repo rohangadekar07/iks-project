@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+<defs><linearGradient id="hill" x2="0" y2="1"><stop stop-color="#b8a27b"/><stop offset="1" stop-color="#80694a"/></linearGradient><pattern id="stone" width="42" height="28" patternUnits="userSpaceOnUse"><path d="M0 0H42M0 14H42M21 0V14M5 14V28" stroke="#786348" stroke-width="1.5" opacity=".6" fill="none"/></pattern></defs>
+<rect width="1200" height="620" fill="#ede2cd"/>
+<path d="M0 490 Q130 450 230 335 Q330 205 445 248 Q565 290 665 195 Q775 92 900 214 Q1020 340 1200 425V620H0Z" fill="url(#hill)" opacity=".5"/>
+<path d="M70 480 Q210 425 315 315 Q430 185 530 248 Q665 320 770 206 Q865 105 970 250 Q1050 350 1160 400" fill="none" stroke="#65543a" stroke-width="5"/>
+<!-- ramparts and gate -->
+<path d="M280 330 V245 H350 V330 H420 V220 H495 V330 H570 V270 H640 V330 H730 V240 H805 V330 H875 V260 H940 V330" fill="#d4c19c" stroke="#584731" stroke-width="7"/>
+<path d="M280 245 H350 M420 220 H495 M570 270 H640 M730 240 H805 M875 260 H940" stroke="#584731" stroke-width="6"/>
+<path d="M280 330 H940 V370 H280Z" fill="url(#stone)" stroke="#584731" stroke-width="5"/>
+<path d="M535 370 V314 Q610 240 685 314 V370Z" fill="#eadcc0" stroke="#584731" stroke-width="6"/>
+<!-- inner rooms -->
+<rect x="345" y="385" width="170" height="90" fill="#d6c39e" stroke="#66543b" stroke-width="4"/><rect x="725" y="385" width="170" height="90" fill="#d6c39e" stroke="#66543b" stroke-width="4"/>
+<path d="M360 410 H500 M360 435 H500 M740 410 H880 M740 435 H880" stroke="#907855" stroke-width="3"/>
+<!-- cistern -->
+<ellipse cx="630" cy="470" rx="57" ry="18" fill="#8ca59a" stroke="#5a6c60" stroke-width="4"/><path d="M573 470 V510 Q630 535 687 510 V470" fill="#9fb7ab" stroke="#5a6c60" stroke-width="4"/>
+<!-- labels -->
+<g font-family="Arial,sans-serif" fill="#493a29" font-size="20" letter-spacing="1.3">
+<text x="125" y="120">WATCH / RIDGE</text><path d="M270 126 L400 225" stroke="#66533a" stroke-width="2" fill="none"/>
+<text x="490" y="90">RAMPART</text><path d="M560 98 L610 250" stroke="#66533a" stroke-width="2" fill="none"/>
+<text x="890" y="125">GATE</text><path d="M900 137 L640 320" stroke="#66533a" stroke-width="2" fill="none"/>
+<text x="320" y="555">GARRISON QUARTERS</text><path d="M450 540 L430 470" stroke="#66533a" stroke-width="2" fill="none"/>
+<text x="720" y="555">WATER CISTERN</text><path d="M800 540 L655 495" stroke="#66533a" stroke-width="2" fill="none"/>
+<text x="930" y="465">STORE / KARKHANA</text><path d="M930 450 L880 425" stroke="#66533a" stroke-width="2" fill="none"/>
+</g>
+<text x="600" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#80694a" letter-spacing="3">SCHEMATIC FORT SECTION · NOT A MEASURED DRAWING OF A SINGLE FORT</text>
+</svg>
