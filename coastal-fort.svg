@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#b8c1ac"/><stop offset="1" stop-color="#6e8d82"/></linearGradient><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7dfc9"/><stop offset="1" stop-color="#d4c09d"/></linearGradient></defs>
+<rect width="1200" height="600" fill="url(#sky)"/><path d="M0 340 Q180 320 330 355 T630 345 T920 350 T1200 332 V600 H0Z" fill="url(#sea)"/>
+<path d="M0 425 Q150 402 300 427 T600 422 T900 430 T1200 410 M0 470 Q150 450 300 475 T600 468 T900 476 T1200 458 M0 520 Q150 500 300 525 T600 520 T900 526 T1200 505" fill="none" stroke="#e9e1cc" stroke-width="5" opacity=".8"/>
+<path d="M280 365 Q360 255 480 255 Q580 245 650 300 Q730 265 820 318 L900 400 H240Z" fill="#a88d62" stroke="#594832" stroke-width="5"/>
+<path d="M360 320 V250 H430 V320 H520 V230 H600 V320 H680 V270 H755 V320 H830" fill="#dfd0ae" stroke="#594832" stroke-width="6"/>
+<path d="M360 250 H430 M520 230 H600 M680 270 H755" stroke="#594832" stroke-width="5"/>
+<path d="M450 365 V322 Q490 272 530 322 V365 M650 365 V325 Q690 280 730 325 V365" fill="#ddceb0" stroke="#594832" stroke-width="5"/>
+<!-- ship silhouettes -->
+<g stroke="#584933" stroke-width="5" fill="none"><path d="M105 445 H265 L235 480 H145Z M180 445 V330 M180 340 L130 420 H180Z M188 347 L245 420 H188Z"/><path d="M940 450 H1110 L1070 485 H980Z M1015 450 V330 M1015 340 L970 425 H1015Z M1022 345 L1080 425 H1022Z"/></g>
+<g font-family="Arial,sans-serif" font-size="19" fill="#51422e" letter-spacing="2"><text x="460" y="160">COASTAL WATCH</text><path d="M560 175 L580 225" stroke="#51422e" stroke-width="2"/><text x="95" y="555">SEA APPROACH</text><text x="910" y="555">HARBOUR / ISLAND</text></g>
+<text x="600" y="590" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#f2ead8" letter-spacing="3">ORIGINAL SCHEMATIC ILLUSTRATION · NOT A HISTORICAL IMAGE</text>
+</svg>

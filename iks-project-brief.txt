@@ -1,0 +1,695 @@
+# Build an Interactive Historical Research Website: The Intelligence and Communication Network of Chhatrapati Shivaji Maharaj
+
+You are an expert frontend developer, historical research assistant, UI/UX designer, motion designer, and interactive storytelling specialist.
+
+I want you to build a complete, highly detailed, visually immersive, research-based website for my FY B.Tech Indian Knowledge Systems (IKS) project.
+
+The website's central research topic is:
+
+**"The Hidden Network of Swarajya: Intelligence Gathering, Secret Communication, Spies and Information Exchange Between the Forts of Chhatrapati Shivaji Maharaj."**
+
+The website should explore how intelligence was collected, how spies and messengers operated, how information travelled across the Maratha kingdom, how different forts were connected, and how military and administrative information reached Chhatrapati Shivaji Maharaj.
+
+This is an academic research project presented through an interactive historical digital experience.
+
+---
+
+# 1. DESIGN REFERENCE AND IMPLEMENTATION
+
+Use the visual design and interaction philosophy of the following ThreeUI component as the primary design reference:
+
+Component: `MengToSketchbookLandingPage`
+
+Package: `@designcodeio/threeui`
+
+Reference website:
+https://threeui.com/landing-pages/meng-to-sketchbook.html
+
+Source bundle:
+https://threeui.com/source-code/meng-to-sketchbook-landing-page.json
+
+Study the original implementation, its layout, typography, animations, page transitions, interactive magnifying glass, illustrations, zoom controls, and responsive behaviour before making modifications.
+
+IMPORTANT:
+
+- Do not simply reproduce the Singapore portfolio.
+- Transform its entire content and visual identity into a historical Maratha intelligence manuscript.
+- Preserve the distinctive sketchbook experience, page-turning interactions, visual depth, and tactile feeling.
+- Replace all Singapore-related text, illustrations, imagery, and content.
+- Do not leave any irrelevant portfolio content.
+- Reuse the component's actual implementation and interaction architecture wherever technically possible.
+- Do not recreate it as a static screenshot or a basic HTML landing page.
+
+If the original package or source cannot be retrieved, explain the limitation and build the closest technically sound implementation without pretending that the original source was integrated.
+
+# 2. OVERALL VISUAL IDENTITY
+
+The website should look like an ancient historical research manuscript combined with a premium modern interactive editorial website.
+
+Visual direction:
+
+- Warm ivory and parchment backgrounds.
+- Aged handmade paper textures.
+- Subtle sepia tones.
+- Antique brown and muted saffron accents.
+- Dark ink-like typography.
+- Traditional Marathi manuscript-inspired decorative elements.
+- Historical maps and hand-drawn fort illustrations.
+- Archival document aesthetics.
+- Watercolour illustrations of forts, landscapes, mountains, messengers and historical objects.
+- Elegant serif typography for headings.
+- Highly readable typography for research content.
+
+Avoid excessive black backgrounds, neon colours, generic gradients, dashboard designs, and overly modern corporate styling.
+
+The experience should feel like exploring a preserved historical intelligence archive.
+
+# 3. HERO SECTION
+
+Create a visually striking opening scene.
+
+Main heading:
+
+THE HIDDEN NETWORK OF SWARAJYA
+
+Subtitle:
+
+"Inside the Intelligence, Espionage and Secret Communication Systems of Chhatrapati Shivaji Maharaj"
+
+Supporting description:
+
+"Discover how information travelled across the forts of the Maratha kingdom, how intelligence was gathered, and how a network of agents, messengers and administrators supported the security of Swarajya."
+
+Visual elements:
+
+- A large illustrated open historical manuscript.
+- A detailed hand-painted illustration of Raigad Fort.
+- A historical Maharashtra map subtly visible in the background.
+- Ink illustrations of a messenger, sealed letters and a fort.
+- Floating handwritten annotations.
+- Subtle animated dust particles.
+- A beautiful opening page animation.
+
+Include an interactive button:
+
+"ENTER THE ARCHIVE"
+
+Clicking it should smoothly transition into the main historical experience.
+
+# 4. HISTORICAL BACKGROUND
+
+Create a comprehensive research section introducing:
+
+- Who was Chhatrapati Shivaji Maharaj?
+- The establishment and expansion of Swarajya.
+- The strategic importance of forts.
+- Why information and intelligence were important during the 17th century.
+- The geographical challenges of Maharashtra.
+- The importance of controlling mountain passes, coastal regions and strategic routes.
+- How intelligence could influence military planning and fort security.
+
+Explain the relationship between forts, military administration, territorial control and intelligence gathering.
+
+Include historical timelines, maps, illustrations and properly referenced information.
+
+Do not turn this section into a short biography. Its primary purpose is to establish the historical context of the intelligence network.
+
+# 5. THE INTELLIGENCE NETWORK
+
+This is one of the most important sections of the website.
+
+Research and explain the historical intelligence arrangements associated with Chhatrapati Shivaji Maharaj.
+
+Include detailed subsections:
+
+### A. Bahirji Naik
+
+Investigate the historical accounts associated with Bahirji Naik.
+
+Explain:
+
+- His traditional association with the Maratha intelligence system.
+- His reported responsibilities.
+- Intelligence gathering about enemy movements.
+- Reconnaissance and observation.
+- Information gathering from different territories.
+- His association with the broader intelligence network.
+- What historical sources actually establish about his activities.
+
+Clearly distinguish documented information from later traditions and popular narratives.
+
+Do not invent personal stories, secret missions or unsupported details.
+
+### B. The Role of Spies and Intelligence Agents
+
+Explain the different possible roles of intelligence personnel, including:
+
+- Information collectors.
+- Scouts and reconnaissance agents.
+- Local informants.
+- Travelling messengers.
+- Agents observing enemy movements.
+- People gathering information from markets, settlements and military camps.
+
+Investigate historical terminology such as Jasud and Harkara/Halkara.
+
+Explain their roles only where supported by historical sources.
+
+### C. What Information Was Collected?
+
+Create detailed categories:
+
+1. Enemy troop movements.
+2. Enemy military strength.
+3. Fort security and vulnerabilities.
+4. Supply routes and provisions.
+5. Political developments.
+6. Local administrative information.
+7. Enemy commanders and their movements.
+8. Possible threats to Swarajya.
+9. Strategic geographical information.
+
+Explain why each category mattered.
+
+# 6. HOW SECRET INFORMATION TRAVELLED BETWEEN FORTS
+
+This is the central research question of the entire website.
+
+Create a complete, detailed, visually interactive section explaining how intelligence and information could travel between different forts and administrative centres.
+
+Investigate historical evidence concerning:
+
+- Human messengers.
+- Harkaras and intelligence agents.
+- Travelling informants.
+- Written correspondence.
+- Sealed letters.
+- News reports.
+- Oral reporting.
+- Administrative communication.
+- Information carried through trusted intermediaries.
+
+Investigate the historical terms:
+
+- Akhbar/Akhbarat: news reports.
+- Lakhotepatre: closed or sealed letters.
+- Zabani: oral or witness testimony.
+
+Explain these terms with historical context and citations. Do not assume that every method was exclusively a secret communication technique.
+
+For every communication method, explain:
+
+1. What it was.
+2. Who potentially used it.
+3. Why it was useful.
+4. How the information travelled.
+5. What risks were involved.
+6. How the recipient could receive and interpret it.
+7. What historical evidence supports the explanation.
+
+IMPORTANT HISTORICAL ACCURACY REQUIREMENT:
+
+Investigate the word "Bakhar" or "Bakhari".
+
+Do not automatically describe Bakhar as a secret language or encryption system.
+
+Research its actual historical meaning and explain the distinction between Bakhar as a historical prose/chronicle tradition and any separately documented communication or encoding practices.
+
+If there is no reliable evidence for a particular secret code or language, explicitly state that it is unverified.
+
+You may include a clearly labelled hypothetical demonstration of how a coded message might work, but never present an invented example as an authentic 17th-century Maratha cipher.
+
+# 7. INTERACTIVE SECRET MESSAGE DEMONSTRATION
+
+Create a dedicated interactive experience titled:
+
+"THE JOURNEY OF A SECRET MESSAGE"
+
+The visitor should be able to follow a hypothetical intelligence message from one fort to another.
+
+Example scenario:
+
+A scout observes unusual enemy movement near a strategic location.
+
+The information is communicated to a trusted intermediary, who carries a written or oral report towards the appropriate administrative or military authority.
+
+The receiving authority evaluates the report and passes relevant information to the next destination.
+
+Build an interactive step-by-step animation:
+
+STEP 1: Intelligence is collected.
+
+STEP 2: The information is recorded or memorised.
+
+STEP 3: A trusted messenger or intermediary is assigned.
+
+STEP 4: The information travels towards its destination.
+
+STEP 5: The receiving fort or authority receives the information.
+
+STEP 6: The report is reviewed and an appropriate response is determined.
+
+Show an animated letter moving along the route.
+
+Add:
+
+- Animated messenger illustrations.
+- A travelling parchment or sealed-letter animation.
+- Route highlights.
+- Delivery status indicators.
+- Interactive information cards.
+- A timeline showing each stage.
+
+Clearly label this as an illustrative historical reconstruction rather than a documented individual transmission event.
+
+# 8. INTERACTIVE MAHARASHTRA FORT NETWORK MAP
+
+This should be one of the most visually impressive features of the entire website.
+
+Create a large, interactive, historically informed map of Maharashtra.
+
+Use a geographically meaningful Maharashtra outline and place historically relevant forts at their approximate real-world locations.
+
+Research and consider including:
+
+- Raigad Fort.
+- Rajgad Fort.
+- Torna Fort.
+- Sinhagad Fort.
+- Shivneri Fort.
+- Pratapgad Fort.
+- Panhala Fort.
+- Vijaydurg Fort.
+- Sindhudurg Fort.
+- Purandar Fort.
+
+Add other historically relevant locations when supported by research.
+
+IMPORTANT:
+
+Do not imply that every listed fort was under Shivaji Maharaj's control throughout the same period. Explain changes in control and historical context wherever relevant.
+
+### Map interactions
+
+When a visitor hovers over a fort:
+
+- Highlight its location.
+- Display its name.
+- Show a small historical illustration.
+- Display a brief historical description.
+
+When a visitor clicks on a fort:
+
+Open an interactive information panel containing:
+
+- Fort name.
+- Geographical location.
+- Historical importance.
+- Approximate historical context.
+- Strategic importance.
+- Relevant intelligence or communication connections, if documented.
+- Historical photographs or illustrations.
+- References and sources.
+
+### Intelligence route visualisation
+
+Allow visitors to select two forts.
+
+Show an animated connecting route between them.
+
+Animate a small messenger symbol travelling along the selected route.
+
+Display:
+
+- Starting location.
+- Destination.
+- Illustrative communication stages.
+- Geographical challenges.
+- Relevant historical context.
+
+Do not invent historically verified communication routes or travel times.
+
+Any reconstructed routes must be explicitly labelled as illustrative rather than proven historical routes.
+
+Add an option to display all selected fort locations and their connections together.
+
+# 9. HOW DID THE RECEIVING FORT KNOW THAT A MESSAGE HAD ARRIVED?
+
+Create a dedicated research section investigating message receipt and acknowledgement.
+
+Explain the difference between:
+
+- Sending information.
+- Physical delivery.
+- Receipt of a message.
+- Verification of information.
+- Administrative recording.
+- Passing information to the appropriate authority.
+
+Research whether historical records establish any specific acknowledgement or confirmation practices.
+
+Do not invent a universal signal system.
+
+If evidence for flags, torches, smoke signals, drums, coded symbols or other visual signals is insufficient, explain that limitation rather than presenting cinematic assumptions as facts.
+
+You can include hypothetical visual demonstrations, provided they are clearly marked as reconstructions.
+
+# 10. FORT ADMINISTRATION AND SECURITY
+
+Create a detailed section explaining the administrative structure of Maratha forts.
+
+Research the responsibilities associated with:
+
+- Havaldar.
+- Sabnis.
+- Karkhanis.
+- Sarnobat.
+- Other relevant administrative and military personnel.
+
+Explain:
+
+- Fort security.
+- Record keeping.
+- Correspondence.
+- Supply management.
+- Coordination.
+- Internal supervision.
+- Responsibilities of fort officers.
+
+Explain how administrative organisation supported fort security and information management.
+
+Include a visual hierarchy diagram and an illustrated fort cross-section.
+
+# 11. HISTORICAL COMMUNICATION METHODS
+
+Create separate illustrated chapters for different communication methods supported by historical research.
+
+Possible chapters:
+
+- Written correspondence.
+- Sealed letters.
+- Oral reports.
+- Human messengers.
+- Intelligence agents.
+- News reports.
+- Local informants.
+- Administrative reporting.
+
+For each chapter, provide substantial information, historical terminology, a visual illustration, advantages, limitations and references.
+
+Do not invent the existence of sophisticated encryption systems or communication technologies without documentary evidence.
+
+# 12. HISTORICAL CASE STUDIES
+
+Include detailed case studies that demonstrate the importance of intelligence, reconnaissance, strategic information and communication during Shivaji Maharaj's military campaigns.
+
+Investigate historically relevant events such as:
+
+- The campaign associated with Afzal Khan and Pratapgad.
+- The events surrounding Shaista Khan's presence in Pune.
+- The escape from Agra.
+- The strategic importance of Raigad.
+- The naval and coastal security system.
+
+For every case study, explain:
+
+1. Historical background.
+2. Strategic situation.
+3. Information and intelligence requirements.
+4. Decisions and actions.
+5. Historical evidence.
+6. What can reasonably be inferred.
+7. What remains uncertain.
+
+Do not invent spy dialogue, secret messages or undocumented communication routes.
+
+# 13. HISTORICAL TIMELINE
+
+Create an interactive timeline covering the important developments of Shivaji Maharaj's life, military campaigns, fort acquisitions, administrative developments and the expansion of Swarajya.
+
+Allow users to click on events to explore detailed historical information.
+
+Include dates only when sufficiently supported by credible historical references.
+
+# 14. SOURCES AND HISTORICAL REFERENCES
+
+This is an extremely important academic requirement.
+
+Every research chapter must have its own references section.
+
+Do not generate historical information from random blogs, social media posts, AI-generated articles or unsourced websites.
+
+Prioritise:
+
+- Academic books.
+- University publications.
+- Peer-reviewed historical research.
+- Primary historical documents.
+- Archival collections.
+- Government and institutional historical resources.
+- Reputable museums and research institutions.
+
+Investigate these starting references:
+
+1. Stewart Gordon, The Marathas 1600–1818, Cambridge University Press.
+2. Prachi Deshpande, Creative Pasts: Historical Memory and Identity in Western India, 1700–1960.
+3. Historical Letters Relating to Shivaji, available through the Indira Gandhi National Centre for the Arts.
+4. University of Mumbai academic material on the History of Marathas.
+5. IGNCA archival and historical resources.
+6. Academic research on the Ajnapatra and Maratha statecraft.
+7. Historical research on the intelligence arrangements described in the Chitnis Bakhar.
+
+Starting source URLs:
+
+https://www.cambridge.org/core/books/marathas-16001818/
+
+https://ignca.gov.in/Asi_data/35126.pdf
+
+https://mu.ac.in/old/wp-content/uploads/2022/06/Paper-IV-Social-Economic-and-Administrative-History-of-the-Marathas-English-Version.pdf
+
+https://mu.ac.in/old/wp-content/uploads/2024/09/MA-History-SEM-1-History-of-Marathas-1630-CE-1680-CE.pdf
+
+https://idsa.in/publisher/journal-of-defence-studies/a-regional-intervention-in-the-debate-on-indias-strategic-culture-maratha-statecraft-in-agyapatra
+
+These are starting points, not an exhaustive bibliography.
+
+Research additional credible sources where necessary.
+
+### Mandatory citation rules
+
+- Every major historical claim must have an identifiable source.
+- Every chapter must include its own references.
+- Place small citation numbers beside relevant paragraphs.
+- Clicking a citation should open the original source.
+- Include author, publication title, publisher or institution, and publication date wherever available.
+- Provide a central bibliography at the end.
+- Distinguish primary sources from secondary historical interpretations.
+- Do not fabricate books, authors, URLs, quotations or page numbers.
+- If a source cannot be accessed or verified, do not pretend that it has been read.
+- If sources disagree, explain the disagreement.
+
+# 15. HISTORICAL PHOTOGRAPHS AND ILLUSTRATIONS
+
+The website must contain a large number of visual assets.
+
+However, information must remain more important than decoration.
+
+Use:
+
+- Real photographs of Maharashtra's forts.
+- Archival historical manuscripts.
+- Maps.
+- Historical paintings and illustrations.
+- Fort architecture.
+- Mountain landscapes.
+- Historical correspondence.
+- Watercolour-style illustrations.
+- Hand-drawn diagrams.
+- Illustrated historical objects.
+
+Use credible image sources such as government tourism websites, museums, archives, Wikimedia Commons and institutional collections.
+
+For every image:
+
+- Verify what it depicts.
+- Include its source.
+- Include an appropriate caption.
+- Include attribution or licence information where required.
+- Do not label modern photographs as historical photographs.
+- Do not use unrelated images simply to fill space.
+
+The website should have a carefully curated combination of historical photography and illustrated visual storytelling.
+
+# 16. INTERACTIVE DESIGN AND ANIMATIONS
+
+The website must have sophisticated, smooth animations throughout.
+
+Implement:
+
+### Page animations
+- Realistic sketchbook page turning.
+- Paper curling.
+- Page flipping.
+- Smooth chapter transitions.
+- Scroll-based reveals.
+
+### Cursor animations
+- Custom historical ink-inspired cursor.
+- Subtle cursor-following effects.
+- Interactive cursor states over clickable elements.
+- Small ink ripple or highlight effects.
+
+### Hover animations
+- Fort illustrations respond to hovering.
+- Historical images have subtle zoom effects.
+- Buttons have elegant transitions.
+- Chapter titles animate when approached.
+- Cards reveal additional information.
+
+### Magnifying glass
+Recreate the draggable magnifying glass interaction from the reference website.
+
+The visitor should be able to drag it over:
+
+- Historical maps.
+- Fort illustrations.
+- Manuscript pages.
+- Historical documents.
+
+It should provide a magnified view of the content beneath it.
+
+### Other animations
+- Floating handwritten annotations.
+- Moving ink strokes.
+- Animated geographical routes.
+- Travelling messenger illustrations.
+- Animated parchment.
+- Subtle paper textures.
+- Interactive timelines.
+- Scroll-triggered historical illustrations.
+
+All animations must be smooth and purposeful.
+
+Avoid excessive motion that makes reading difficult.
+
+Provide a reduced-motion fallback and ensure the website remains usable on mobile devices.
+
+# 17. CHAPTER INDEX AND NAVIGATION
+
+Create a beautiful editorial index inspired by the reference website.
+
+Organise the chapters in a clean, readable list.
+
+Suggested navigation:
+
+01. Introduction to Swarajya
+02. The Strategic Importance of Forts
+03. The Intelligence Network
+04. Bahirji Naik
+05. Spies and Intelligence Agents
+06. Communication Between Forts
+07. Historical Communication Methods
+08. The Journey of a Secret Message
+09. The Maharashtra Fort Network Map
+10. Message Receipt and Verification
+11. Fort Administration
+12. Historical Case Studies
+13. Historical Timeline
+14. Research Findings
+15. References and Bibliography
+
+Clicking a chapter should take the visitor to the corresponding section with a smooth transition.
+
+# 18. RESEARCH FINDINGS AND CONCLUSION
+
+Create a final academic section that answers the central research questions:
+
+- How did the Maratha intelligence network operate?
+- What roles did spies and messengers perform?
+- How was information transmitted?
+- What was the role of forts in information management?
+- What historical evidence supports the communication methods?
+- What aspects remain uncertain due to limitations in historical records?
+
+End with a balanced academic conclusion explaining the importance of intelligence and communication to the organisation and security of Swarajya.
+
+# 19. TECHNICAL REQUIREMENTS
+
+Build the website directly inside the existing project.
+
+Before editing:
+
+1. Inspect the existing project structure.
+2. Identify the framework, dependencies and current components.
+3. Read the ThreeUI source and understand its implementation.
+4. Identify which assets and dependencies can be reused.
+
+Technical expectations:
+
+- React and TypeScript where compatible with the existing project.
+- Reusable components.
+- Clean project structure.
+- Responsive design.
+- Optimised images.
+- Lazy loading for image-heavy sections.
+- Smooth scrolling.
+- Accessible navigation.
+- Functional interactions.
+- Good loading performance.
+- No broken image paths.
+- No non-functional buttons.
+- No placeholder sections.
+- No fake citations.
+
+Use Three.js or the existing ThreeUI implementation for advanced visual interactions where appropriate.
+
+Do not compromise readability or performance for animations.
+
+# 20. RESPONSIVE DESIGN
+
+The experience must work on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Desktop should provide the full immersive sketchbook experience.
+
+On mobile:
+
+- Adapt the manuscript layout.
+- Maintain readable typography.
+- Make the map touch-friendly.
+- Preserve important animations without compromising performance.
+- Ensure all information and references remain accessible.
+
+# 21. FINAL QUALITY REQUIREMENTS
+
+The finished website must feel like a premium digital historical archive, not a college assignment template.
+
+Priorities in order:
+
+1. Historical accuracy.
+2. Research depth and information quality.
+3. Proper source attribution.
+4. Functional interactive Maharashtra fort map.
+5. Strong visual storytelling.
+6. Smooth and sophisticated animations.
+7. Responsive performance.
+
+There should be substantially more meaningful historical information than decorative images.
+
+Every major topic should have detailed explanations rather than short generic paragraphs.
+
+Do not fill the website with repetitive AI-generated content.
+
+Do not invent historical facts to make the project appear more impressive.
+
+Do not use fabricated historical documents, fabricated quotes or fictional secret codes without labelling them as hypothetical demonstrations.
+
+Finally, run the application, inspect the complete website in a browser, test all interactions, verify the map, inspect the citations, and fix visual or functional problems before considering the project complete.
+
+The final result should be impressive enough for a university IKS research presentation and detailed enough that I can confidently explain its sections during an academic interview.
+
+**The central idea: Make the visitor feel as though they are opening a historical intelligence archive and discovering how information moved across the forts of Swarajya.**
