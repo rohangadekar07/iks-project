@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eee5d3">
+<meta name="description" content="An interactive historical research archive exploring intelligence, communication and fort administration in the Swarajya of Chhatrapati Shivaji Maharaj.">
+<title>The Hidden Network of Swarajya — A Historical Research Archive</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top" id="siteHeader">
+  <a class="name" href="#sketchbook" aria-label="The Swarajya Archive, back to cover">The Swarajya Archive</a>
+  <nav class="top-quick-nav" aria-label="Quick navigation">
+    <a href="#archive-index">Index</a>
+    <a href="#map">Fort map</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#sources">Sources</a>
+  </nav>
+  <div class="chapter-nav-wrap">
+    <div class="chapter-nav-label"><span class="chapter-nav-rule"></span><span>Folio index</span><small>Navigate the archive</small></div>
+    <nav class="chapter-rail" id="chapterRail" aria-label="Navigate every part of the historical archive">
+      <a class="chapter-link" href="#sketchbook"><span class="chapter-number">00</span><span class="chapter-name">Cover</span></a>
+      <a class="chapter-link" href="#archive-index"><span class="chapter-number">✳</span><span class="chapter-name">Index</span></a>
+      <a class="chapter-link" href="#plates"><span class="chapter-number">I–IX</span><span class="chapter-name">Plates</span></a>
+      <a class="chapter-link" href="#about"><span class="chapter-number">01</span><span class="chapter-name">Setting</span></a>
+      <a class="chapter-link" href="#forts"><span class="chapter-number">02</span><span class="chapter-name">Forts</span></a>
+      <a class="chapter-link" href="#intelligence"><span class="chapter-number">03</span><span class="chapter-name">Intelligence</span></a>
+      <a class="chapter-link" href="#bahirji"><span class="chapter-number">04</span><span class="chapter-name">Bahirji Naik</span></a>
+      <a class="chapter-link" href="#agents"><span class="chapter-number">05</span><span class="chapter-name">Agents</span></a>
+      <a class="chapter-link" href="#communication"><span class="chapter-number">06</span><span class="chapter-name">Dispatch</span></a>
+      <a class="chapter-link" href="#methods"><span class="chapter-number">07</span><span class="chapter-name">Methods</span></a>
+      <a class="chapter-link" href="#journey"><span class="chapter-number">08</span><span class="chapter-name">Message trail</span></a>
+      <a class="chapter-link" href="#map"><span class="chapter-number">09</span><span class="chapter-name">Fort map</span></a>
+      <a class="chapter-link" href="#receipt"><span class="chapter-number">10</span><span class="chapter-name">Verification</span></a>
+      <a class="chapter-link" href="#administration"><span class="chapter-number">11</span><span class="chapter-name">Administration</span></a>
+      <a class="chapter-link" href="#cases"><span class="chapter-number">12</span><span class="chapter-name">Case studies</span></a>
+      <a class="chapter-link" href="#timeline"><span class="chapter-number">13</span><span class="chapter-name">Timeline</span></a>
+      <a class="chapter-link" href="#findings"><span class="chapter-number">14</span><span class="chapter-name">Findings</span></a>
+      <a class="chapter-link" href="#sources"><span class="chapter-number">15</span><span class="chapter-name">Sources</span></a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="sketchbook" class="hero">
+    <p class="hero-kicker">IKS Research Archive · FY B.Tech · Volume I</p>
+    <h1 class="hero-title"><span class="title-line">The Hidden Network of</span><em>Swarajya</em></h1>
+    <p class="hero-subtitle">Inside the intelligence, espionage and communication systems associated with Chhatrapati Shivaji Maharaj</p>
+    <p class="hero-intro">How did information move across a kingdom of hills, passes, forts and coastal strongholds? This archive follows the evidence left in letters, chronicles and administrative accounts.</p>
+    <a class="enter-archive" href="#about">Enter the archive</a>
+
+    <div class="sb-wrap" id="sbWrap">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <filter id="sb-mblur-1"><feGaussianBlur stdDeviation="5 0"/></filter>
+        <filter id="sb-mblur-2"><feGaussianBlur stdDeviation="14 0"/></filter>
+      </svg>
+      <div class="sb-stage" id="sbStage">
+        <button class="sb-arrow left" id="sbLeft" aria-label="Previous illustrated plate">
+          <svg viewBox="0 0 14 44" width="14" height="44" fill="none" aria-hidden="true"><polyline points="11,3 3,22 11,41" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="sb-3d" id="sb3d">
+          <div class="sb-tilt" id="sbTilt">
+            <div class="sb-cast ambient" aria-hidden="true"></div>
+            <div class="sb-cast contact" aria-hidden="true"></div>
+            <div class="sb-cast hair" aria-hidden="true"></div>
+            <div class="sb-book" id="sbBook" aria-label="Interactive historical sketchbook"><img class="sb-fallback" src="assets/plate-01.svg" alt="An open two-page historical archive spread with separate left and right page layouts"></div>
+          </div>
+          <div class="zoomwrap" id="zoomWrap" aria-hidden="true"><div class="zoominner" id="zoomInner"></div></div>
+          <div class="loupe" id="loupe"><span class="grip"></span><span class="ring"><span class="lens" id="loupeLens"><span class="mag" id="loupeMag"></span></span></span></div>
+        </div>
+        <button class="sb-arrow right" id="sbRight" aria-label="Next illustrated plate">
+          <svg viewBox="0 0 14 44" width="14" height="44" fill="none" aria-hidden="true"><polyline points="3,3 11,22 3,41" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="sb-captions" id="sbCaptions"></div>
+      <div class="sb-tools" role="group" aria-label="Sketchbook view controls">
+        <button class="tool" id="zOut" aria-label="Zoom out"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8.6" cy="8.6" r="5.6"/><path d="M12.8 12.8 17.4 17.4M6.2 8.6h4.8"/></svg></button>
+        <span class="zoom-read" id="zRead">100%</span>
+        <button class="tool" id="zIn" aria-label="Zoom in"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8.6" cy="8.6" r="5.6"/><path d="M12.8 12.8 17.4 17.4M6.2 8.6h4.8M8.6 6.2v4.8"/></svg></button>
+        <span class="tool-sep" aria-hidden="true"></span>
+        <button class="tool" id="loupeBtn" aria-label="Toggle magnifying glass" aria-pressed="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8.8" cy="8.8" r="5.8"/><path d="M13 13l4.4 4.4M6.4 7.2a3.2 3.2 0 0 1 2.4-1.4" opacity=".55"/></svg></button>
+      </div>
+      <p class="sb-hint" id="sbHint">Drag a page to turn it · Move the magnifier across the manuscript</p>
+    </div>
+    <button class="hero-down" id="heroDown" aria-label="Scroll to historical introduction"><svg viewBox="0 0 44 22" width="20" height="12" fill="none" aria-hidden="true"><polyline points="3,3 22,11 41,3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="3,11 22,19 41,11" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </section>
+
+  <div class="rule" aria-hidden="true"></div>
+
+  <section id="about" class="about">
+    <div>
+      <p class="section-label">01 · Historical setting</p>
+      <h2 class="section-title">A kingdom shaped by terrain, conflict and information</h2>
+      <p class="bio">Chhatrapati Shivaji Maharaj (1630–1680) built Swarajya in a Deccan where Mughal and Bijapur power, local landed families and regional conflicts overlapped. Stewart Gordon’s account places his early life in a landscape marked by warfare, famine and competing political authorities. The geography was not a backdrop: the Sahyadri range, the Konkan coast, the plateau and the passes between them shaped how armies moved and how strongholds mattered.<a class="cite" href="#src1">[1]</a></p>
+      <p class="bio">The forts were points of defence and administration. They sheltered garrisons, guarded routes, held stores and supported control over surrounding settlements. A message network should therefore be studied as part of a wider system of governance, not as a separate modern-style intelligence agency with a neat organisation chart.<a class="cite" href="#src2">[2]</a><a class="cite" href="#src3">[3]</a></p>
+      <div class="stat-row">
+        <div class="stat"><b>1630–1680</b><span>Shivaji Maharaj’s lifetime</span></div>
+        <div class="stat"><b>12</b><span>Inscribed Maratha military landscape components</span></div>
+        <div class="stat"><b>2025</b><span>UNESCO inscription year</span></div>
+      </div>
+      <div class="note"><strong>Research frame</strong>The archive asks how reports were gathered, carried, received and used. It does not assume that every fort was simultaneously under Shivaji Maharaj’s control or that one fixed courier route connected them all.</div>
+    </div>
+    <figure class="figure">
+      <img class="bloom" data-fallback="assets/fort-mini.svg" src="https://commons.wikimedia.org/wiki/Special:FilePath/RaigadFort.jpg?width=1400" alt="Modern photograph of the stone ruins at Raigad Fort" loading="lazy">
+      <figcaption>Raigad Fort. Modern photograph by Sonu Singh Bhati, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:RaigadFort.jpg" target="_blank" rel="noopener">Image record and licence</a>.</figcaption>
+    </figure>
+  </section>
+
+
+  <section class="photo-essay" aria-label="Photographic field notes from Maharashtra forts">
+    <div class="photo-essay-head"><span>FIELD PHOTOGRAPHS · MODERN VIEWS</span><p>Stone, ridge and sea</p></div>
+    <div class="photo-essay-grid">
+      <a class="photo-tile tile-wide" href="https://commons.wikimedia.org/wiki/File:Rajgad_Fort_in_Pune,_Maharashtra.jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rajgad_Fort_in_Pune%2C_Maharashtra.jpg?width=1600" alt="Modern photograph of Rajgad Fort on a Sahyadri ridge" loading="lazy"><span>Rajgad · ridge fortress<small>Daniel Romanson · CC0 1.0</small></span></a>
+      <a class="photo-tile" href="https://commons.wikimedia.org/wiki/File:Pratapgad_fort_in_Maharashtra.jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pratapgad_fort_in_Maharashtra.jpg?width=1200" alt="Modern photograph of Pratapgad Fort" loading="lazy"><span>Pratapgad · hill-forest fort<small>Subodh Kulkarni · CC BY-SA 4.0</small></span></a>
+      <a class="photo-tile" href="https://commons.wikimedia.org/wiki/File:SINDHUDURG_FORT.jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/SINDHUDURG_FORT.jpg?width=1200" alt="Modern photograph of Sindhudurg Fort surrounded by the sea" loading="lazy"><span>Sindhudurg · island fort<small>Sanjaybhagwat · CC BY-SA 4.0</small></span></a>
+    </div>
+    <p class="photo-essay-note">Photographs show present-day sites. They are not historical images or evidence of 17th-century events. Each image links to its Commons record; full attribution and licence details are in <a href="LICENSES.md">the photo credits</a>.</p>
+  </section>
+
+  <section id="archive-index" class="index-shell">
+    <p class="section-label">Contents · 15 chapters</p>
+    <h2 class="section-title" style="margin:14px 0 25px;">The research index</h2>
+    <div class="index-grid">
+      <a class="index-link" href="#about"><small>01</small><span>Introduction to Swarajya</span></a>
+      <a class="index-link" href="#forts"><small>02</small><span>The strategic importance of forts</span></a>
+      <a class="index-link" href="#intelligence"><small>03</small><span>The intelligence network</span></a>
+      <a class="index-link" href="#bahirji"><small>04</small><span>Bahirji Naik</span></a>
+      <a class="index-link" href="#agents"><small>05</small><span>Spies and intelligence agents</span></a>
+      <a class="index-link" href="#communication"><small>06</small><span>Communication between forts</span></a>
+      <a class="index-link" href="#methods"><small>07</small><span>Historical communication methods</span></a>
+      <a class="index-link" href="#journey"><small>08</small><span>The journey of a secret message</span></a>
+      <a class="index-link" href="#map"><small>09</small><span>The Maharashtra fort network map</span></a>
+      <a class="index-link" href="#receipt"><small>10</small><span>Message receipt and verification</span></a>
+      <a class="index-link" href="#administration"><small>11</small><span>Fort administration</span></a>
+      <a class="index-link" href="#cases"><small>12</small><span>Historical case studies</span></a>
+      <a class="index-link" href="#timeline"><small>13</small><span>Historical timeline</span></a>
+      <a class="index-link" href="#findings"><small>14</small><span>Research findings</span></a>
+      <a class="index-link" href="#sources"><small>15</small><span>References and bibliography</span></a>
+    </div>
+  </section>
+
+  <section id="plates" class="plates">
+    <p class="section-label">Illustrated plates · Turn the pages above</p>
+    <ol class="plate-list" id="plateList"></ol>
+  </section>
+
+  <section id="forts" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">02 / TERRAIN</div><div><h2 class="section-title">Why the forts mattered</h2><p class="section-deck">Forts converted a difficult landscape into a system of defended positions, supply points and administrative centres.</p></div></div>
+      <div class="columns-2">
+        <div class="copy">
+          <p>The Western Ghats rise sharply from the Konkan side before opening onto the Deccan plateau. The routes between these zones pass through valleys, ridges and narrow approaches. A fort placed above a pass could observe movement, complicate an enemy advance and protect a route used by local people and military traffic. Sen’s source-based study describes the forts as positions that blocked approaches and guarded passes; it also discusses the role of the hill country and the Mavalis in Shivaji’s military organisation.<a class="cite" href="#src3">[3]</a></p>
+          <p>Fort value was not only defensive. A stronghold needed a garrison, gate control, food and war-material stores, records, officers and contact with the territory around it. Sen’s discussion of Sabhasad’s account treats these roles as interdependent. That makes a fort an information node in a broad administrative sense, even when a direct message log does not survive.<a class="cite" href="#src3">[3]</a></p>
+          <p>The coastal forts add another geography. UNESCO’s 2025 description distinguishes hill forts, a hill-forest fort, a hill-plateau fort, coastal forts and island forts. The list includes Raigad, Rajgad, Pratapgad, Panhala, Vijaydurg and Sindhudurg among its Maharashtra components. The inscription recognises the military landscapes across a longer period, from the late seventeenth to the early nineteenth century, not only Shivaji Maharaj’s lifetime.<a class="cite" href="#src4">[4]</a></p>
+        </div>
+        <div class="columns-2">
+          <figure class="figure"><img data-fallback="assets/fort-mini.svg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Shivneripic7.jpg?width=1200" alt="Basalt fort walls and watchtower at Shivneri Fort" loading="lazy"><figcaption>Shivneri Fort. Photograph by Reflectionsbyprajakta, 2018, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Shivneripic7.jpg" target="_blank" rel="noopener">Image record</a>.</figcaption></figure>
+          <figure class="figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pratapgad_fort_in_Maharashtra.jpg?width=1200" alt="Pratapgad Fort on a forested ridge in the Sahyadri range" loading="lazy"><figcaption>Pratapgad Fort. Photograph by Subodh Kulkarni, 2021, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Pratapgad_fort_in_Maharashtra.jpg" target="_blank" rel="noopener">Image record</a>.</figcaption></figure>
+        </div>
+      </div>
+      <div class="note"><strong>Control changed over time</strong>A location pin marks a fort’s present geography, not a claim that it was under Shivaji Maharaj’s control throughout 1630–1680. Fort possession, alliance and military use changed across campaigns and treaties. The modern UNESCO property also spans a longer chronology than this project’s core period.<a class="cite" href="#src4">[4]</a></div>
+    </div>
+  </section>
+
+  <section id="intelligence" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">03 / INFORMATION</div><div><h2 class="section-title">The intelligence network</h2><p class="section-deck">A useful reconstruction begins with the tasks information had to perform, then asks which people and records can actually be identified.</p></div></div>
+      <div class="copy">
+        <p>Shivaji’s smaller forces often faced larger armies. Information about movement, terrain, enemy camp arrangements and local conditions could help reduce that disadvantage. Sen writes that Shivaji organised a body of spies and identifies Bahirji Naik Jadhav as its chief. The same passage ties intelligence to the use of unfamiliar hill tracks and rapid movement. Sen’s footnotes point readers to Chitnis and Sabhasad, so the claim belongs to a source chain that should be examined rather than repeated as an unqualified contemporary fact.<a class="cite" href="#src3">[3]</a></p>
+        <p>The available material supports a broad picture of observation and reporting, but not a fully documented modern bureau. The surviving evidence is uneven: chronicles offer narratives; Persian and Rajasthani correspondence offers dated reports; administrative works describe fort and military organisation. Those source types answer different questions and should not be merged into one frictionless story.<a class="cite" href="#src1">[1]</a><a class="cite" href="#src2">[2]</a><a class="cite" href="#src3">[3]</a></p>
+      </div>
+      <div class="columns-3" style="margin-top:26px;">
+        <article class="card"><span class="tag">Task 01</span><h3>Observe</h3><p>Watch roads, passes, camps, garrisons and local movement. These are practical intelligence questions; surviving sources do not identify every observer by name.</p></article>
+        <article class="card"><span class="tag">Task 02</span><h3>Interpret</h3><p>Compare a report with known terrain, earlier news and the source’s reliability. A report is information to assess, not automatically truth.</p></article>
+        <article class="card"><span class="tag">Task 03</span><h3>Transmit</h3><p>Carry information by writing, speech or an intermediary. The documents show correspondence and reports, but not a universal route or signalling code.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="bahirji" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">04 / PERSON</div><div><h2 class="section-title">Bahirji Naik: separating record from legend</h2><p class="section-deck">The name is part of the historical tradition. The detail attached to it needs source criticism.</p></div></div>
+      <div class="columns-2">
+        <div class="copy">
+          <p>Surendranath Sen’s <em>Administrative System of the Marathas</em> names “Bahirji Naik Jadhav” as the chief of Shivaji’s spies. Sen’s footnotes cite Chitnis and Sabhasad, including Sabhasad page 93 for the episode involving knowledge of hill tracks. This is a clear statement in an established historical study, but Sen wrote in 1925 and is interpreting earlier narrative material, not presenting a contemporary service file for Bahirji.<a class="cite" href="#src3">[3]</a> Sarkar’s preface to the second edition of <em>Shivaji and His Times</em> says he preferred Sabhasad and describes the Chitnis Bakhar as uncritical and often deliberately false. That is a direct warning against treating every later anecdote as fact.<a class="cite" href="#src6">[6]</a></p>
+          <p>The consulted Cambridge chapter on Shivaji and the Maratha polity does not supply a detailed Bahirji biography, and the Persian letters in Sarkar’s collection do not function as a personal dossier of his missions. That absence does not prove that Bahirji did not exist; it means that claims about his exact rank, recruitment, disguises, secret journeys and individual operations require direct citations to the relevant bakhar or archival record before they can be treated as established fact.<a class="cite" href="#src1">[1]</a><a class="cite" href="#src2">[2]</a><a class="cite" href="#src3">[3]</a></p>
+          <div class="note"><strong>Careful formulation</strong>“Sen identifies Bahirji Naik Jadhav as the chief of Shivaji’s spies, drawing on Chitnis and Sabhasad.” This is more defensible than presenting every popular story about Bahirji as a verified event.</div>
+        </div>
+        <div>
+          <div class="card"><span class="tag">What the current source chain supports</span><h3>A named intelligence leader in later historical writing</h3><p>Sen’s account connects Bahirji with intelligence gathering and knowledge of hill tracks, while citing earlier Marathi narrative sources. This supports discussion of a remembered intelligence role, not a complete operational biography.</p></div>
+          <div class="card" style="margin-top:14px;"><span class="tag">What remains unverified here</span><h3>The cinematic details</h3><p>Precise dates for secret missions, particular disguises, coded phrases, the size of his network and a detailed chain of command are not established by the materials cited in this archive.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agents" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">05 / PEOPLE</div><div><h2 class="section-title">Spies, scouts, informants and messengers</h2><p class="section-deck">These are functional categories for studying information work. They should not be mistaken for a complete list of formal Maratha ranks.</p></div></div>
+      <div class="data-list">
+        <div class="data-item"><b>Scouts / reconnaissance</b><span>Observe terrain, routes, river crossings, passes and the movement of forces. The importance of hill tracks appears in Sen’s account of Bahirji’s intelligence tradition.<a class="cite" href="#src3">[3]</a></span></div>
+        <div class="data-item"><b>Local informants</b><span>Residents, traders or people with access to roads and settlements could provide local news. This is a plausible category of information source, but individual Maratha informants should be named only when a document identifies them.</span></div>
+        <div class="data-item"><b>News collectors</b><span>Gather accounts about enemy movements, local officials, supplies and political changes. Sen describes a spy organisation; the surviving evidence does not reveal every sub-role or reporting format.<a class="cite" href="#src3">[3]</a></span></div>
+        <div class="data-item"><b>Human messengers</b><span>Carry written or oral information to another office or commander. The documents show correspondence and orders, but a standard Maratha relay-service map is not established here.</span></div>
+        <div class="data-item"><b>Harkara</b><span>A term well attested in Mughal information history for a news carrier who could also gather information. Abhishek Kaicker discusses late-seventeenth-century Mughal secret reporters and couriers, including harkara. This is comparative evidence for Mughal usage, not proof that every Maratha messenger held the same formal title.<a class="cite" href="#src7">[7]</a></span></div>
+        <div class="data-item"><b>Jasud</b><span>A term encountered in regional historical vocabulary for a spy or news-gatherer, but its precise use as a standard Maratha office in the period needs a dated source citation. This archive does not assign it a universal rank.</span></div>
+      </div>
+      <div class="note"><strong>Terminology caution</strong>“Harkara” is especially well documented in Mughal administrative writing. A comparative term should not be silently converted into evidence for a formal Maratha department.</div>
+    </div>
+  </section>
+
+  <section id="communication" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">06 / TRANSMISSION</div><div><h2 class="section-title">How information could travel between forts</h2><p class="section-deck">The record points to correspondence, reports and trusted intermediaries. It does not yet yield one universal “secret communication system”.</p></div></div>
+      <div class="copy">
+        <p>Jadunath Sarkar’s <em>House of Shivaji</em> collects and translates Persian letters connected with Shivaji and his political world. In his introduction, Sarkar explains that he includes news-letters or manuscript reports of proceedings and speeches at royal courts or camps under the term <em>akhbarat</em>. He stresses their value as dated state papers. This gives the project direct evidence for a documentary form of news reporting, while also reminding us that much of this material belongs to the Mughal and Persian administrative world rather than a uniquely Maratha secret code.<a class="cite" href="#src2">[2]</a></p>
+        <p>Letters could move from an office or commander to another authority; reports could be carried by a person; oral information could be passed through an intermediary. But a sealed letter is not automatically a cipher, and a messenger is not automatically a spy. The purpose, sender, recipient and source context have to be identified before a communication method is assigned a security function.</p>
+      </div>
+      <table class="method-table">
+        <thead><tr><th>Form</th><th>What it means in this study</th><th>Evidence and limits</th></tr></thead>
+        <tbody>
+          <tr><td>Akhbar / Akhbarat</td><td>News letters or manuscript reports recording events, proceedings and speeches at court or camp.</td><td>Sarkar explicitly uses the term in the introduction to <em>House of Shivaji</em>. These are historical reports, not automatically encrypted messages. Sah’s study of Mughal information systems provides comparative context for akhbarat and reporting structures.<a class="cite" href="#src2">[2]</a><a class="cite" href="#src8">[8]</a></td></tr>
+          <tr><td>Written correspondence</td><td>Letters and orders between political or administrative actors.</td><td>Numerous dated letters in Sarkar’s collection establish the importance of written communication. Their survival varies by archive and language.<a class="cite" href="#src2">[2]</a></td></tr>
+          <tr><td>Sealed letter</td><td>A document closed or authenticated before delivery.</td><td>Sealing is a plausible administrative practice, but the specific label “lakhote-patre” has not been verified in the consulted source set as a named Maratha intelligence channel.</td></tr>
+          <tr><td>Oral report</td><td>News conveyed verbally by a person who observed or received it.</td><td>Possible in a world of human messengers, but “zabani” has not been established here as a formal, standard Maratha dispatch category.</td></tr>
+          <tr><td>Harkara</td><td>A courier or news-carrier in Mughal administrative usage, sometimes also gathering information.</td><td>Useful as a comparison for Mughal information systems; do not assume identical institutional use by the Marathas.<a class="cite" href="#src7">[7]</a></td></tr>
+          <tr><td>Bakhar</td><td>A Marathi prose chronicle or historical narrative tradition.</td><td>Cambridge describes early bakhars as important but often hagiographical and sometimes confused in chronology. A bakhar is not a secret language or cipher.<a class="cite" href="#src1">[1]</a></td></tr>
+        </tbody>
+      </table>
+      <div class="note"><strong>Historical finding</strong>The distinction between “Bakhar” and a cipher matters. The sources consulted identify bakhars as historical narratives. No reliable evidence in this source set establishes Bakhar as a secret language or encryption system.</div>
+    </div>
+  </section>
+
+  <section id="methods" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">07 / METHODS</div><div><h2 class="section-title">Communication methods and their risks</h2><p class="section-deck">A method is only as secure as its people, route, document handling and verification.</p></div></div>
+      <div class="columns-2">
+        <div class="copy">
+          <p><strong>Written correspondence</strong> could preserve instructions and give the recipient a document to refer to. It also created risks: interception, copying, delay, loss or deliberate misrepresentation. Sarkar’s collection of Persian correspondence demonstrates the historical value of surviving letters, but it should not be read as a complete archive of every Maratha dispatch.<a class="cite" href="#src2">[2]</a></p>
+          <p><strong>Oral reporting</strong> avoided carrying a readable paper, but depended on the messenger’s memory, trustworthiness and ability to repeat details accurately. Without a corroborating document, later historians may struggle to identify the original wording.</p>
+          <p><strong>Human couriers</strong> could move along established roads, tracks and passes. Terrain, weather, enemy patrols, fatigue and the need to avoid suspicion affected delivery. The map in this project shows only illustrative connections between selected forts, not proven courier itineraries.</p>
+        </div>
+        <div class="copy">
+          <p><strong>Local intelligence</strong> could come from observation of camps, markets, settlements and traffic. The content might be useful but incomplete: a rumour about troop strength is not the same as a verified muster.</p>
+          <p><strong>Administrative reports</strong> could move information about stores, garrisons, accounts and officer conduct. Sen’s account describes duties distributed across fort officers and correspondence with government or district authorities. This supports a link between administration and information control, not proof of a fully documented message-routing protocol.<a class="cite" href="#src3">[3]</a></p>
+          <p><strong>News reports</strong> such as akhbarat are especially useful to historians because their dated contents can be compared against other evidence. Their existence shows reporting practices, but does not by itself prove the information was secret or encoded.<a class="cite" href="#src2">[2]</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">08 / INTERACTIVE RECONSTRUCTION</div><div><h2 class="section-title">The journey of a secret message</h2><p class="section-deck">Follow a hypothetical intelligence report from observation to decision. The sequence is illustrative, not a documented 17th-century transmission event.</p></div></div>
+      <div class="journey-layout">
+        <div class="journey-steps" id="journeySteps" aria-label="Message journey stages">
+          <button class="journey-step active" data-step="0"><span class="num">01</span><span>Intelligence is collected</span></button>
+          <button class="journey-step" data-step="1"><span class="num">02</span><span>Information is recorded or memorised</span></button>
+          <button class="journey-step" data-step="2"><span class="num">03</span><span>A trusted intermediary is assigned</span></button>
+          <button class="journey-step" data-step="3"><span class="num">04</span><span>The report travels</span></button>
+          <button class="journey-step" data-step="4"><span class="num">05</span><span>The receiving authority gets the report</span></button>
+          <button class="journey-step" data-step="5"><span class="num">06</span><span>The report is assessed</span></button>
+        </div>
+        <div class="journey-panel" aria-live="polite">
+          <span class="step-label" id="journeyLabel">Stage 01 · Observation</span>
+          <h3 id="journeyTitle">A scout notices unusual movement</h3>
+          <p id="journeyText">A person familiar with a road or pass observes a change in traffic near an enemy position. The report begins as an observation, not as a verified conclusion about the enemy’s intention.</p>
+          <div class="journey-controls"><button class="archive-btn" id="journeyPrev" disabled>Previous</button><button class="archive-btn" id="journeyNext">Next stage →</button></div>
+          <div class="progress-track"><div class="progress-fill" id="journeyProgress" style="width:16.666%;"></div></div>
+        </div>
+      </div>
+      <p class="disclaimer">This reconstruction demonstrates a possible information workflow only. It does not name a historical scout, messenger, destination, route, code or delivery time.</p>
+    </div>
+  </section>
+
+  <section id="map" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">09 / GEOGRAPHY</div><div><h2 class="section-title">The Maharashtra fort network</h2><p class="section-deck">Explore selected hill, plateau and coastal forts. Select two locations to draw an illustrative link between them.</p></div></div>
+      <div class="map-layout">
+        <div class="map-stage" id="mapStage">
+          <svg id="maharashtraMap" viewBox="0 0 760 600" preserveAspectRatio="none" role="img" aria-label="Schematic map of Maharashtra with selected fort locations plotted at approximate geographic positions">
+            <defs><pattern id="mapDots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#9c8968" opacity=".28"/></pattern></defs>
+            <path d="M108 72 L145 38 L195 54 L226 70 L253 100 L285 103 L316 124 L345 113 L377 123 L404 146 L438 143 L461 166 L490 179 L509 207 L543 220 L558 256 L585 269 L592 303 L623 328 L641 355 L624 390 L610 413 L578 423 L564 455 L529 475 L494 479 L465 510 L424 516 L388 533 L353 529 L320 550 L288 541 L256 548 L226 530 L199 516 L181 486 L157 474 L141 444 L132 405 L117 378 L108 343 L91 323 L97 290 L84 263 L91 228 L81 201 L90 171 L84 143 L98 115Z" class="map-outline"/>
+            <path d="M108 72 L145 38 L195 54 L226 70 L253 100 L285 103 L316 124 L345 113 L377 123 L404 146 L438 143 L461 166 L490 179 L509 207 L543 220 L558 256 L585 269 L592 303 L623 328 L641 355 L624 390 L610 413 L578 423 L564 455 L529 475 L494 479 L465 510 L424 516 L388 533 L353 529 L320 550 L288 541 L256 548 L226 530 L199 516 L181 486 L157 474 L141 444 L132 405 L117 378 L108 343 L91 323 L97 290 L84 263 L91 228 L81 201 L90 171 L84 143 L98 115Z" fill="url(#mapDots)"/>
+            <path d="M95 180 Q180 205 245 240 T365 270 T500 320 T620 355" class="map-river"/>
+            <path d="M112 280 Q205 290 285 320 T455 370 T596 390 M130 370 Q220 395 300 420 T460 460" class="map-hill"/>
+            <path d="M590 250 L610 265 L604 284" class="map-hill"/><path d="M185 125 Q250 145 310 160" class="map-hill"/>
+            <path id="routePath" class="map-route" d=""/>
+            <text x="365" y="295" font-family="Georgia,serif" font-size="19" fill="#947d59" opacity=".56" letter-spacing="5">MAHARASHTRA</text>
+            <text x="112" y="455" font-family="Arial,sans-serif" font-size="10" fill="#9a896c" letter-spacing="2">KONKAN</text>
+            <text x="448" y="125" font-family="Arial,sans-serif" font-size="10" fill="#9a896c" letter-spacing="2">DECCAN PLATEAU</text>
+            <text x="655" y="510" font-family="Arial,sans-serif" font-size="10" fill="#9a896c" letter-spacing="2" text-anchor="end">EAST</text>
+            <path d="M680 62 V112 M680 62 l-8 15 h16Z" fill="none" stroke="#9a7950" stroke-width="2"/><text x="680" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#9a7950">N</text>
+          </svg>
+          <div id="mapPins"></div>
+          <div class="courier" id="courier" aria-hidden="true"></div>
+          <div class="map-legend">● Selected fort locations · dashed line = illustrative link</div>
+        </div>
+        <aside class="map-side" aria-live="polite">
+          <span class="map-label" id="fortType">Selected fort · Hill stronghold</span>
+          <img class="fort-preview" id="fortPreview" src="https://commons.wikimedia.org/wiki/Special:FilePath/RaigadFort.jpg?width=1200" alt="Modern photograph of Raigad Fort" loading="lazy"><p class="photo-credit" id="fortPhotoCredit"><a href="https://commons.wikimedia.org/wiki/File:RaigadFort.jpg" target="_blank" rel="noopener">Sonu Singh Bhati · CC BY-SA 4.0 · image record ↗</a></p>
+          <h3 id="fortName">Raigad</h3>
+          <p id="fortDescription">A major hill stronghold associated with Shivaji Maharaj’s capital and coronation. The map pin shows an approximate present location, not a verified intelligence relay point.</p>
+          <div class="map-meta" id="fortMeta">Raigad district · Western Maharashtra<br>18.236° N, 73.444° E · approximate</div>
+          <div class="map-selects">
+            <label>From<select id="routeFrom"><option value="raigad">Raigad</option><option value="rajgad">Rajgad</option><option value="torna">Torna</option><option value="sinhagad">Sinhagad</option><option value="shivneri">Shivneri</option><option value="pratapgad">Pratapgad</option><option value="purandar">Purandar</option><option value="panhala">Panhala</option><option value="vijaydurg">Vijaydurg</option><option value="sindhudurg">Sindhudurg</option></select></label>
+            <label>To<select id="routeTo"><option value="pratapgad">Pratapgad</option><option value="raigad">Raigad</option><option value="rajgad">Rajgad</option><option value="torna">Torna</option><option value="sinhagad">Sinhagad</option><option value="shivneri">Shivneri</option><option value="purandar">Purandar</option><option value="panhala">Panhala</option><option value="vijaydurg">Vijaydurg</option><option value="sindhudurg">Sindhudurg</option></select></label>
+          </div>
+          <div class="map-actions"><button class="archive-btn" id="drawRoute">Animate illustrative link</button><button class="archive-btn" id="showNetwork">Show schematic network</button><button class="archive-btn" id="showAll">Reset map</button></div>
+          <p class="map-caveat" id="routeStatus">Choose a fort marker to read its note. Route lines are schematic links only; they are not documented 17th-century courier routes and carry no travel-time claim.</p>
+        </aside>
+      </div>
+      <p class="disclaimer">Geographical reference: UNESCO identifies the component forts in the Maratha Military Landscapes property. All pins here are approximate present-day locations; the outline is a simplified editorial silhouette, not an official administrative boundary. <a href="https://whc.unesco.org/en/list/1739/maps/" target="_blank" rel="noopener">UNESCO geographical data</a>.<a class="cite" href="#src4">[4]</a></p>
+    </div>
+  </section>
+
+  <section id="receipt" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">10 / VERIFICATION</div><div><h2 class="section-title">How did the receiving fort know a message had arrived?</h2><p class="section-deck">Sending, delivery, receipt, verification and action are separate stages. The records do not establish one universal acknowledgement ritual.</p></div></div>
+      <div class="columns-2">
+        <div class="copy">
+          <p>A message could be sent and still fail to arrive. It could arrive but be misunderstood, arrive late, be delivered to the wrong officer or be based on a false report. A historical account of information systems should keep these steps separate rather than assuming that “message sent” means “order received and executed”.</p>
+          <p>Sen’s discussion of fort administration describes strict procedures for the gates and a division of duties among the Havaldar, Sabnis and Sarnobat. These controls relate to access and fort security. They are not evidence of a specific signal used to acknowledge every incoming letter.<a class="cite" href="#src3">[3]</a></p>
+        </div>
+        <div class="copy">
+          <p>Sarkar’s collection of Agra correspondence shows reports and instructions moving between officials after Shivaji’s disappearance from custody in 1666. The dated reports describe the discovery, searches and enquiries. This is useful evidence for reporting and administrative response, but it should not be turned into proof of a universal Maratha flag, torch, smoke, drum or coded-symbol system.<a class="cite" href="#src2">[2]</a></p>
+          <div class="note"><strong>What can be said safely</strong>Written replies, enquiries and administrative orders are historically visible in the documentary record. A standard fort-to-fort receipt signal is not established by the sources used here.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="administration" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">11 / GOVERNANCE</div><div><h2 class="section-title">Fort administration and security</h2><p class="section-deck">The distribution of authority helped connect physical defence with stores, accounting and correspondence.</p></div></div>
+      <div class="copy">
+        <p>Surendranath Sen’s <em>Administrative System of the Marathas</em> discusses Sabhasad’s description of three principal fort officers: Havaldar, Sabnis and Sarnobat. It describes them as working together rather than leaving the whole fort to one person. Sen also explains the Karkhanis’s role in keeping stores and associated accounts.<a class="cite" href="#src3">[3]</a> The <em>Agyapatra</em>, attributed to Ramchandra Amatya and generally dated to around 1715, is a posthumous text reflecting remembered statecraft rather than a day-to-day office manual from Shivaji’s lifetime. Arpita Anant’s study notes its sections on administration, forts and the navy, and its injunction that the ruler maintain sources of information among the people and the army. It also describes prescribed rotation of fort officers and non-hereditary appointments. These are prescriptions in a later text and should not be assumed to describe uniform practice at every fort.<a class="cite" href="#src9">[9]</a></p>
+      </div>
+      <div class="hierarchy" aria-label="Fort administrative roles diagram">
+        <div class="role lead"><b>Fort administration</b><span>Shared command, supervision and accountability. The Agyapatra tradition stresses rotation and non-hereditary appointments.</span></div>
+        <div class="role"><b>Havaldar</b><span>Fort command and gate security; keys and access controls are highlighted in Sen’s account.</span></div>
+        <div class="role"><b>Sabnis</b><span>Accounts and administrative writing; correspondence and records are linked with this office in the source discussion.</span></div>
+        <div class="role"><b>Sarnobat</b><span>Military command and garrison responsibilities; large forts could divide rampart duties among officers.</span></div>
+        <div class="role wide"><b>Karkhanis</b><span>Stores and provisions, including grain and war materials; records of income, expenditure and distribution. The role supported the fort’s ability to remain supplied.</span></div>
+      </div>
+      <figure class="figure" style="margin-top:24px;">
+        <img class="diagram" src="assets/fort-cross-section.svg" alt="Schematic cross-section of a hill fort showing a watch ridge, rampart, gate, garrison quarters, water cistern and store" loading="lazy">
+        <figcaption>Original schematic cross-section showing functions that supported a fort’s defence and administration. It is not a measured drawing of a specific 17th-century fort.</figcaption>
+      </figure>
+      <div class="note"><strong>Why this matters for intelligence</strong>Security checks, records, provisioning and correspondence produced information about the fort’s condition and the people responsible for it. This is an institutional basis for information management, though not proof of a separate signal network.</div>
+    </div>
+  </section>
+
+  <section id="cases" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">12 / HISTORICAL EPISODES</div><div><h2 class="section-title">Case studies: information under pressure</h2><p class="section-deck">The events show why information mattered. The evidence does not always identify the exact intelligence channel behind a decision.</p></div></div>
+      <div class="case-grid">
+        <article class="case-card">
+          <img data-fallback="assets/fort-mini.svg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pratapgad_fort_in_Maharashtra.jpg?width=1000" alt="Pratapgad Fort ridge and fortifications" loading="lazy"><p class="case-caption">Modern photograph by Subodh Kulkarni, 2021, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Pratapgad_fort_in_Maharashtra.jpg" target="_blank" rel="noopener">Image record</a>.</p>
+          <div class="inner"><small>1659 · Pratapgad</small><h3>Afzal Khan campaign</h3><p>Pratapgad had been completed in 1656 under Moropant Pingle, according to a Maharashtra Government protection schedule. The encounter with Afzal Khan is dated 10 November 1659 in the same government document. Terrain, negotiation and the military situation mattered; a named secret message route is not established by this source alone.<a class="cite" href="#src5">[5]</a></p></div>
+        </article>
+        <article class="case-card">
+          <img data-fallback="assets/fort-mini.svg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Laal_Mahal%2C_Pune.jpg?width=1000" alt="The present-day reconstructed Lal Mahal in Pune" loading="lazy"><p class="case-caption">Modern photograph by ईशानी, 26 September 2021, CC BY-SA 4.0. This is the present-day reconstruction, not a period photograph. <a href="https://commons.wikimedia.org/wiki/File:Laal_Mahal,_Pune.jpg" target="_blank" rel="noopener">Image record and licence</a>.</p>
+          <div class="inner"><small>1663 · Pune</small><h3>Shaista Khan’s night attack</h3><p>Jadunath Sarkar’s account devotes a section to Shaista Khan’s march on Pune and the night attack in April 1663. In his preface, he explains his preference for contemporary English and Dutch factory records alongside Persian and Marathi materials, rather than relying uncritically on later chronicles. The episode illustrates the value of access and local knowledge, but the surviving evidence does not license invented dialogue or a detailed secret signal procedure.<a class="cite" href="#src6">[6]</a></p></div>
+        </article>
+        <article class="case-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Agra_Fort.jpg?width=1200" alt="Modern photograph of Agra Fort, used only as architectural context for the 1666 episode" loading="lazy"><p class="case-caption">Modern photograph by Raj.kaithwar, CC BY-SA 3.0. It is not a photograph of the residence or courtyard where Shivaji was detained; used only as architectural context. <a href="https://commons.wikimedia.org/wiki/File:Agra_Fort.jpg" target="_blank" rel="noopener">Image record and licence</a>.</p>
+          <div class="inner"><small>1666 · Agra</small><h3>Escape and the paper trail</h3><p>Letters collected in <em>House of Shivaji</em> document the concern after Shivaji’s disappearance from Mughal custody. Reports, searches and enquiries show information being gathered and passed among officials. Different accounts vary on date and route, so the escape story should be read comparatively, not as one uncontested narrative.<a class="cite" href="#src2">[2]</a></p></div>
+        </article>
+        <article class="case-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SINDHUDURG_FORT.jpg?width=1200" alt="Modern photograph of Sindhudurg island fort on the Konkan coast" loading="lazy"><p class="case-caption">Modern photograph of Sindhudurg Fort by Sanjaybhagwat, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:SINDHUDURG_FORT.jpg" target="_blank" rel="noopener">Image record</a>.</p>
+          <div class="inner"><small>1664–1680 · Konkan coast</small><h3>Coastal and naval security</h3><p>Sarkar’s chapter on naval enterprises describes the growth of maritime operations, while the Agyapatra study treats forts and the navy as connected parts of defence. The later UNESCO property includes coastal and island forts such as Vijaydurg and Sindhudurg. This supports the strategic importance of coastal strongholds; it does not establish a specific intelligence message sent between a named sea fort and an inland fort.<a class="cite" href="#src6">[6]</a><a class="cite" href="#src9">[9]</a><a class="cite" href="#src4">[4]</a></p></div>
+        </article>
+      </div>
+      <div class="note"><strong>Interpretive limit</strong>These cases demonstrate intelligence requirements and information problems. They do not independently prove the same named spy, coded language or courier route in each episode.</div>
+    </div>
+  </section>
+
+  <section id="timeline" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">13 / CHRONOLOGY</div><div><h2 class="section-title">A compact historical timeline</h2><p class="section-deck">Select an event to read its context. Where a date is contested or source-dependent, the note says so.</p></div></div>
+      <div class="timeline" id="timelineList">
+        <article class="timeline-item open"><button class="timeline-button"><span class="year">FEBRUARY 1630</span><b>Shivaji is born at Shivneri</b></button><div class="timeline-detail">Stewart Gordon gives Shivaji’s birth as February 1630 and places it at the hill fort of Shivneri. Older historical works sometimes use different dates, so this project follows the Cambridge chapter’s chronology.<a class="cite" href="#src1">[1]</a></div></article>
+        <article class="timeline-item"><button class="timeline-button"><span class="year">1656</span><b>Pratapgad is completed</b></button><div class="timeline-detail">A Government of Maharashtra protection schedule states that Pratapgad’s construction was completed in 1656 under the supervision of Moropant Pingle.<a class="cite" href="#src5">[5]</a></div></article>
+        <article class="timeline-item"><button class="timeline-button"><span class="year">10 NOVEMBER 1659</span><b>Afzal Khan is killed near Pratapgad</b></button><div class="timeline-detail">The Maharashtra Government document dates the event to 10 November 1659. The fort’s location and the surrounding terrain are important to the campaign context.<a class="cite" href="#src5">[5]</a></div></article>
+        <article class="timeline-item"><button class="timeline-button"><span class="year">5 APRIL 1663</span><b>Night attack on Shaista Khan’s camp in Pune</b></button><div class="timeline-detail">Sarkar’s chronology places the night attack in April 1663 and discusses it in the chapter on strenuous warfare. His preface describes the use of contemporary English, Dutch, Persian and Marathi records. The event is a case study in access, movement and surprise.<a class="cite" href="#src6">[6]</a></div></article>
+        <article class="timeline-item"><button class="timeline-button"><span class="year">1666</span><b>Agra visit and escape</b></button><div class="timeline-detail">The correspondence reproduced in <em>House of Shivaji</em> records the Agra episode and the reporting that followed Shivaji’s disappearance. Dates and return-route details vary across accounts, so no single version is presented as certain.<a class="cite" href="#src2">[2]</a></div></article>
+        <article class="timeline-item"><button class="timeline-button"><span class="year">1674</span><b>Coronation at Raigad</b></button><div class="timeline-detail">Raigad’s role as the coronation setting marks its importance as a political centre. The administrative papers discussed by Sen refer to the Abhisheka era and the organisation of offices around the coronation period.<a class="cite" href="#src3">[3]</a></div></article>
+        <article class="timeline-item"><button class="timeline-button"><span class="year">1680</span><b>Death of Shivaji Maharaj</b></button><div class="timeline-detail">Shivaji Maharaj died in 1680. The later history of the Maratha military landscape continued well beyond his lifetime, which is why the UNESCO property’s 17th–19th century span should not be collapsed into his reign alone.<a class="cite" href="#src1">[1]</a><a class="cite" href="#src4">[4]</a></div></article>
+        <article class="timeline-item"><button class="timeline-button"><span class="year">11 JULY 2025</span><b>Maratha Military Landscapes enter the UNESCO World Heritage List</b></button><div class="timeline-detail">UNESCO announced the inscription of twelve major fortifications, mostly in Maharashtra, as India’s 44th World Heritage property. This is a modern heritage designation, not a 17th-century administrative category.<a class="cite" href="#src4">[4]</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="findings" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">14 / FINDINGS</div><div><h2 class="section-title">What can we conclude?</h2><p class="section-deck">The evidence supports a strong relationship between information, military mobility and fort administration, but it leaves important gaps.</p></div></div>
+      <div class="finding-grid">
+        <div class="finding"><b>Information mattered strategically</b><p>Reports about movement, terrain, fort conditions and political developments could shape military choices. Sen’s account links intelligence to the ability to move through unfamiliar hill tracks.<a class="cite" href="#src3">[3]</a></p></div>
+        <div class="finding"><b>Forts were information-bearing institutions</b><p>Gate security, stores, accounts and correspondence created practical knowledge about the strength and readiness of a position. Fort administration therefore belongs inside the intelligence question.<a class="cite" href="#src3">[3]</a></p></div>
+        <div class="finding"><b>Written reporting survives unevenly</b><p>Persian letters and akhbarat provide dated information, but they are not a complete record of all messages sent by the Maratha state. A surviving file shows what reached an archive, not every communication that existed.<a class="cite" href="#src2">[2]</a></p></div>
+        <div class="finding"><b>Some popular claims remain unverified</b><p>The sources used here do not establish a secret Bakhar language, a universal coded signal system, a fixed network of courier times or a detailed biography of every intelligence agent.</p></div>
+      </div>
+      <div class="copy" style="margin-top:26px;">
+        <p>The most defensible reconstruction is a layered system: local observation and intelligence gathering; human intermediaries and correspondence; military and administrative authorities receiving information; and forts serving as defended centres in a difficult landscape. The structure was probably flexible rather than a single modern bureaucracy with a complete surviving paper trail. This conclusion treats the evidence seriously without filling its gaps with fiction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sources" class="chapter">
+    <div class="section-shell">
+      <div class="section-head"><div class="section-no">15 / BIBLIOGRAPHY</div><div><h2 class="section-title">Sources and historical references</h2><p class="section-deck">Primary documents, source-based studies and institutional material are distinguished below. Each chapter links back to the references used for its claims.</p></div></div>
+      <ol class="sources-list">
+        <li id="src1"><div><span class="source-type">Secondary scholarship · Cambridge University Press</span><b>Stewart Gordon, <em>The Marathas 1600–1818</em> (1993)</b><p>New Cambridge History of India. Relevant chapters include “The Geopolitics of Maharashtra” and “Shivaji (1630–80) and the Maratha polity”. Used for broad political context, Shivaji’s chronology and critical discussion of bakhar literature. <a href="https://www.cambridge.org/core/books/marathas-16001818/" target="_blank" rel="noopener">Book record</a> · <a href="https://www.cambridge.org/core/books/abs/marathas-16001818/shivaji-163080-and-the-maratha-polity/77CF65447181F279BA73A6A5D6B1E048" target="_blank" rel="noopener">Chapter record</a>.</p></div></li>
+        <li id="src2"><div><span class="source-type">Document collection and historical interpretation · IGNCA digital copy</span><b>Jadunath Sarkar, <em>House of Shivaji: Studies and Documents of Maratha History, Royal Period</em> (Calcutta, 1940)</b><p>Includes “Historical Letters relating to Shivaji” and translated Persian correspondence. Sarkar explains akhbarat as news-letters or manuscript reports of proceedings at court or camp. The book is a scholarly compilation and translation of documents, not a raw archive scan of every original. <a href="https://ignca.gov.in/Asi_data/35126.pdf" target="_blank" rel="noopener">Open the digitised volume</a>.</p></div></li>
+        <li id="src3"><div><span class="source-type">Source-based historical study · University of Calcutta / LBSNAA Library</span><b>Surendranath Sen, <em>Administrative System of the Marathas</em>, second edition, revised and enlarged (1925)</b><p>Discusses fort administration, the duties associated with Havaldar, Sabnis, Sarnobat and Karkhanis, and the Bahirji Naik tradition. Sen cites Sabhasad and Chitnis; the book should be read as a secondary analysis of earlier source material. <a href="https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/107673.pdf" target="_blank" rel="noopener">Open the digitised copy</a>.</p></div></li>
+        <li id="src4"><div><span class="source-type">Institutional heritage record · UNESCO World Heritage Centre</span><b>“Maratha Military Landscapes of India” (inscribed 2025)</b><p>UNESCO’s geographical data lists component forts and coordinates; its inscription note describes the different fort types and the longer late-17th to early-19th-century span. <a href="https://whc.unesco.org/en/list/1739/maps/" target="_blank" rel="noopener">Geographical data and map</a> · <a href="https://www.unesco.org/en/articles/maratha-military-landscapes-india-inscribed-unesco-world-heritage-list-indias-44th-world-heritage-0" target="_blank" rel="noopener">UNESCO announcement, 15 July 2025</a> · <a href="https://culture.gov.in/latest-news/maratha-military-landscapes-india-added-world-heritage-list" target="_blank" rel="noopener">Government of India announcement, 11 July 2025</a>.</p></div></li>
+        <li id="src5"><div><span class="source-type">Government document · Government of Maharashtra</span><b>Government Resolution / protection schedule for Pratapgad Fort (6 February 2024)</b><p>States that Pratapgad’s construction was completed in 1656 under Moropant Pingle and dates the Afzal Khan event to 10 November 1659. <a href="https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/English/202402061724318923.pdf" target="_blank" rel="noopener">Open the government document</a>.</p></div></li>
+        <li id="src6"><div><span class="source-type">Historical study · digitised text</span><b>Jadunath Sarkar, <em>Shivaji and His Times</em>, second edition, revised and enlarged (1920)</b><p>Sarkar’s preface emphasises contemporary records, including Persian letters and English/Dutch factory records, and criticises the uncritical use of Chitnis Bakhar. The contents include detailed chapters on Afzal Khan, the night attack on Shaista Khan, the Agra escape and naval enterprises. Used for source criticism and the case-study framing. <a href="https://en.wikisource.org/wiki/Shivaji_and_His_Times" target="_blank" rel="noopener">Full digitised text and contents</a>.</p></div></li>
+        <li id="src7"><div><span class="source-type">Comparative context · History and Theory, 2025</span><b>Abhishek Kaicker, “From Eternity to Apocalypse: Time, News, and History between the Mughal and British Empires, 1556–1785” (23 April 2025)</b><p>Discusses Mughal information and reporting networks, including the late-seventeenth-century use of secret reporters and couriers known as harkara. Used only for Mughal-period comparison; it does not prove the same office structure in the Maratha state. <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/hith.12381" target="_blank" rel="noopener">Article and DOI</a>.</p></div></li>
+        <li id="src8"><div><span class="source-type">Comparative context · Indian Historical Review, 2020</span><b>Ram Shankar Sah, “Mughal State and the Information System: 1556–1707” (2020)</b><p>Examines news reporting, akhbarat and intelligence in Mughal administration. This source is used to contextualise Mughal reporting terms, not as direct proof of Maratha institutional practice. <a href="https://journals.sagepub.com/doi/10.1177/0376983619889517" target="_blank" rel="noopener">Article record and DOI</a>.</p></div></li>
+        <li id="src9"><div><span class="source-type">Strategic studies · Journal of Defence Studies, 2021</span><b>Arpita Anant, “A ‘Regional’ Intervention in the Debate on India’s Strategic Culture: Maratha Statecraft in Agyapatra” (Vol. 15, No. 3, July–September 2021, pp. 93–121)</b><p>Studies the Agyapatra’s treatment of governance, fort management, maritime power and the ruler’s sources of information among the people and army. The article describes the text as likely written around 1715, after Shivaji’s death, and therefore as a later account of statecraft. <a href="https://idsa.in/publisher/journal-of-defence-studies/a-regional-intervention-in-the-debate-on-indias-strategic-culture-maratha-statecraft-in-agyapatra" target="_blank" rel="noopener">Article record</a> · <a href="https://www.idsa.in/system/files/jds/jds-15-3-aanant.pdf" target="_blank" rel="noopener">PDF</a>.</p></div></li>
+        <li id="src10"><div><span class="source-type">Photographic assets · Wikimedia Commons</span><b>Modern photographs of Maharashtra forts and related sites</b><p>These are present-day photographs, not historical images. Photographers and licences are credited beside the photographs and listed in the accompanying <a href="LICENSES.md">image-credit register</a>. Examples include <a href="https://commons.wikimedia.org/wiki/File:RaigadFort.jpg" target="_blank" rel="noopener">Raigad by Sonu Singh Bhati, CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Rajgad_Fort_in_Pune,_Maharashtra.jpg" target="_blank" rel="noopener">Rajgad by Daniel Romanson, CC0 1.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Shivneripic7.jpg" target="_blank" rel="noopener">Shivneri by Reflectionsbyprajakta, CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Pratapgad_fort_in_Maharashtra.jpg" target="_blank" rel="noopener">Pratapgad by Subodh Kulkarni, CC BY-SA 4.0</a> and <a href="https://commons.wikimedia.org/wiki/File:SINDHUDURG_FORT.jpg" target="_blank" rel="noopener">Sindhudurg by Sanjaybhagwat, CC BY-SA 4.0</a>. Agra Fort is used only as modern architectural context for the 1666 case study, not as the site of a verified detention scene.</p></div></li>
+        <li id="src11"><div><span class="source-type">University teaching material · University of Mumbai</span><b>Department of History, <em>Social, Economic and Administrative History of the Marathas</em> (Paper IV, English version)</b><p>Curricular teaching material provided as a starting reference in the project brief. It is useful for orientation and terminology, but the major claims in this site are tied to the more specific historical studies and documents listed above. <a href="https://mu.ac.in/old/wp-content/uploads/2022/06/Paper-IV-Social-Economic-and-Administrative-History-of-the-Marathas-English-Version.pdf" target="_blank" rel="noopener">Open University of Mumbai PDF</a> · <a href="https://mu.ac.in/old/wp-content/uploads/2024/09/MA-History-SEM-1-History-of-Marathas-1630-CE-1680-CE.pdf" target="_blank" rel="noopener">MA History course material</a>.</p></div></li>
+        <li id="src12"><div><span class="source-type">Historiography and historical memory · Columbia University Press</span><b>Prachi Deshpande, <em>Creative Pasts: Historical Memory and Identity in Western India, 1700–1960</em> (2007)</b><p>Further reading on how the Maratha past was written, remembered and re-used in later political and cultural settings. It is not used as direct evidence for a 17th-century spy operation. <a href="https://cup.columbia.edu/book/creative-pasts/9780231124867/" target="_blank" rel="noopener">Columbia University Press book record</a> · <a href="https://www.jstor.org/stable/10.7312/desh12486" target="_blank" rel="noopener">JSTOR record</a>.</p></div></li>
+      </ol>
+      <p class="disclaimer">Source limitation: “lakhote-patre” and “zabani” are not independently verified here as formal Maratha intelligence categories. Their interpretation should remain provisional until a dated manuscript, scholarly edition or authoritative lexicon entry is identified. No quotation, page number or secret code has been invented for this site.</p>
+    </div>
+  </section>
+
+  <div class="rule" aria-hidden="true"></div>
+  <footer class="foot" id="contact">The Hidden Network of Swarajya · IKS Research Archive · Built as an illustrative digital edition</footer>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>
